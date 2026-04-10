@@ -1,0 +1,149 @@
+/* GENEL AYARLAR */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background-color: #f4f7f6; color: #333; overflow-x: hidden; }
+
+.admin-wrapper { display: flex; }
+
+/* SIDEBAR TASARIMI */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #1e212d; /* Koyu modern ton */
+    color: #fff;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #A65DD4;
+    margin-bottom: 40px;
+}
+
+.sidebar-nav { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+
+.sidebar-nav a {
+    color: #b0b3b8;
+    text-decoration: none;
+    padding: 14px 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    background-color: #A65DD4;
+    color: #fff;
+}
+
+.nav-bottom { margin-top: auto; border-top: 1px solid #333; padding-top: 20px; }
+.logout:hover { background-color: #ff4757 !important; }
+
+/* ANA İÇERİK ALANI */
+.main-content {
+    margin-left: 260px; /* Sidebar kadar boşluk */
+    flex: 1;
+    padding: 40px;
+}
+
+.main-header { margin-bottom: 30px; }
+.main-header h1 { font-size: 26px; color: #2d3436; font-weight: 700; }
+.main-header p { color: #636e72; font-size: 14px; margin-top: 5px; }
+
+/* KART VE TABLO */
+.content-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.status-badge-count {
+    background: #f3e8ff;
+    color: #A65DD4;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.custom-table { width: 100%; border-collapse: collapse; }
+.custom-table th {
+    text-align: left; padding: 15px; color: #b2bec3; font-size: 12px;
+    text-transform: uppercase; border-bottom: 2px solid #f1f2f6;
+}
+
+.custom-table td { padding: 18px 15px; border-bottom: 1px solid #f1f2f6; vertical-align: middle; }
+
+/* BUTONLAR */
+.btn-action {
+    width: 36px; height: 36px; border-radius: 10px; border: none;
+    cursor: pointer; transition: 0.2s; font-size: 14px;
+}
+.view { background: #e3f2fd; color: #2196f3; margin-right: 5px; }
+.approve { background: #e8f5e9; color: #4caf50; margin-right: 5px; }
+.delete { background: #ffebee; color: #f44336; }
+.btn-action:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+
+
+
+/* Şirket Logosu Dairesi */
+.company-logo-circle {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, #A65DD4, #7AD0B0);
+    color: white; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: bold; font-size: 16px; margin-right: 12px;
+}
+
+/* İş Başlığı ve Gönderen */
+.job-title-text { font-weight: 700; color: #2d3436; margin-bottom: 4px; }
+.sender-tag { font-size: 11px; color: #A65DD4; font-weight: 600; display: flex; align-items: center; gap: 5px; }
+
+/* RENKLİ BADGE'LER */
+.type-badge {
+    padding: 4px 12px; border-radius: 12px; font-size: 11px; font-weight: 700; text-transform: uppercase;
+}
+.type-intern { background: #fff3cd; color: #856404; } /* Sarımtırak */
+.type-remote { background: #d1ecf1; color: #0ce5f2; } /* Mavi */
+.type-full { background: #d4edda; color: #155724; }   /* Yeşil */
+
+/* Satır Hover Efekti */
+.custom-table tbody tr { transition: 0.3s; cursor: pointer; }
+.custom-table tbody tr:hover { background-color: #fcfaff; transform: scale(1.01); }
+
+/* Tarih Hücresi */
+.date-cell { font-weight: 600; color: #636e72; font-size: 13px; }
+
+/* Butonları Daha Şık Yapalım */
+.btn-circle {
+    width: 35px; height: 35px; border-radius: 50%; border: none;
+    cursor: pointer; transition: 0.3s; color: white; margin-left: 5px;
+}
+.btn-view { background: #3498db; }
+.btn-view:hover { background: #2980b9; box-shadow: 0 4px 10px rgba(52,152,219,0.3); }
+
+.btn-approve { background: #2ecc71; }
+.btn-approve:hover { background: #27ae60; box-shadow: 0 4px 10px rgba(46,204,113,0.3); }
+
+.btn-reject { background: #e74c3c; }
+.btn-reject:hover { background: #c0392b; box-shadow: 0 4px 10px rgba(231,76,60,0.3); }

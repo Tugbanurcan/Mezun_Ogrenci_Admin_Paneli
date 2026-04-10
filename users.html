@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kullanıcı Yönetimi | Admin Paneli</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="admin-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fas fa-user-graduate"></i>
+                <span>ADMIN PANEL</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                <a href="jobs.html"><i class="fas fa-briefcase"></i> İş/Staj Onayları</a>
+                <a href="mentorship.html"><i class="fas fa-comments"></i> Mentörlük Talepleri</a>
+                <a href="events.html"><i class="fas fa-calendar-alt"></i> Etkinlik Yönetimi</a>
+                <a href="users.html" class="active"><i class="fas fa-users"></i> Kullanıcılar</a>
+                <div class="nav-bottom">
+                    <a href="index.html" id="logoutBtn" class="logout"><i class="fas fa-power-off"></i> Çıkış Yap</a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Kullanıcı Yönetimi</h2>
+                <div class="search-box">
+                    <input type="text" id="userSearch" placeholder="İsim veya e-posta ara..." onkeyup="searchUsers()">
+                </div>
+            </header>
+
+            <section class="card">
+                <div class="card-header" style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3>Tüm Üyeler</h3>
+                    <span id="totalUsersBadge" class="purple-badge">0 Toplam</span>
+                </div>
+                <div class="table-wrapper">
+                    <table id="usersTable">
+                        <thead>
+                            <tr>
+                                <th>Profil</th>
+                                <th>E-posta</th>
+                                <th>Üyelik Tipi</th>
+                                <th>Kayıt Tarihi</th>
+                                <th>İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="js/user.js"></script>
+</body>
+</html>

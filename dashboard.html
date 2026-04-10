@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Mezun-Öğrenci Ağı</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fas fa-user-graduate"></i>
+                <span>ADMIN PANEL</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"class="active"><i class="fas fa-chart-line"></i> Dashboard</a>
+                <a href="jobs.html" ><i class="fas fa-briefcase"></i> İş/Staj Onayları</a>
+                <a href="mentorship.html"><i class="fas fa-comments"></i> Mentörlük Talepleri</a>
+                <a href="events.html"><i class="fas fa-calendar-alt"></i> Etkinlik Yönetimi</a>
+                <a href="users.html"><i class="fas fa-users"></i> Kullanıcılar</a>
+                <div class="nav-bottom">
+                    <a href="index.html" id="logoutBtn" class="logout"><i class="fas fa-power-off"></i> Çıkış Yap</a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Genel Bakış</h2>
+                <div class="admin-profile">
+                    <span>Hoş geldin, Admin</span>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue"><i class="fas fa-briefcase"></i></div>
+                    <div class="stat-info">
+                        <h4>Bekleyen İlanlar</h4>
+                        <p id="pendingJobsCount">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green"><i class="fas fa-user-graduate"></i></div>
+                    <div class="stat-info">
+                        <h4>Yeni Mentörlük</h4>
+                        <p id="mentorshipCount">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon yellow"><i class="fas fa-calendar-alt"></i></div>
+                    <div class="stat-info">
+                        <h4>Aktif Etkinlikler</h4>
+                        <p id="activeEventsCount">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple"><i class="fas fa-users"></i></div>
+                    <div class="stat-info">
+                        <h4>Toplam Üye</h4>
+                        <p id="totalUsersCount">0</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="recent-activity">
+                <div class="card">
+                    <h3>Son Gelen Onay Talepleri</h3>
+                    <div class="table-wrapper">
+                        <table id="recentJobsTable">
+                            <thead>
+                                <tr>
+                                    <th>Başlık</th>
+                                    <th>Gönderen</th>
+                                    <th>Tarih</th>
+                                    <th>Durum</th>
+                                    <th>İşlem</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td colspan="5" style="text-align:center;">Veriler yükleniyor...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

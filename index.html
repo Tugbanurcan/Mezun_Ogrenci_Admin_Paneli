@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mezun-Öğrenci Ağı | Admin Girişi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h2>Mezun-Öğrenci Ağı</h2>
+                <p>Yönetici Paneline Giriş Yapın</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email">E-posta Adresi</label>
+                    <input type="email" id="email" placeholder="admin@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <div id="errorMessage" class="error-message">Hatalı e-posta veya şifre!</div>
+
+                <button type="submit" id="loginBtn" class="login-btn">
+                    <span class="btn-text">Giriş Yap</span>
+                    <div class="spinner" id="loader"></div>
+                </button>
+            </form>
+            
+            <div class="login-footer">
+                <p>&copy; 2024 Mezun-Öğrenci İletişim Ağı</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>

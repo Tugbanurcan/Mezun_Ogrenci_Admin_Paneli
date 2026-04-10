@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İş/Staj Onayları | Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/jobs.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fas fa-user-graduate"></i>
+                <span>ADMIN PANEL</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                <a href="jobs.html" class="active"><i class="fas fa-briefcase"></i> İş/Staj Onayları</a>
+                <a href="mentorship.html"><i class="fas fa-comments"></i> Mentörlük Talepleri</a>
+                <a href="events.html"><i class="fas fa-calendar-alt"></i> Etkinlik Yönetimi</a>
+                <a href="users.html"><i class="fas fa-users"></i> Kullanıcılar</a>
+                <div class="nav-bottom">
+                    <a href="index.html" id="logoutBtn" class="logout"><i class="fas fa-power-off"></i> Çıkış Yap</a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-text">
+                    <h1>İş & Staj Onay Sistemi</h1>
+                    <p>Yeni gelen ilan taleplerini inceleyin ve yönetin.</p>
+                </div>
+            </header>
+
+            <section class="content-card">
+                <div class="card-top">
+                    <h3>Onay Bekleyen Talepler</h3>
+                    <span id="pendingCountBadge" class="status-badge-count">0 Bekliyor</span>
+                </div>
+                
+                <div class="table-container">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Şirket</th>
+                                <th>İlan / Gönderen</th>
+                                <th>Tür / Konum</th>
+                                <th>Tarih</th>
+                                <th style="text-align: right;">İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody id="jobsTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="js/jobs.js"></script>
+</body>
+</html>

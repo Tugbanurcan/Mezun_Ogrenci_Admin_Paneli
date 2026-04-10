@@ -1,0 +1,143 @@
+/* GENEL AYARLAR */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background-color: #f4f7f6; color: #333; overflow-x: hidden; }
+
+.admin-wrapper { display: flex; }
+
+/* SIDEBAR TASARIMI */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #1e212d; /* Koyu modern ton */
+    color: #fff;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #A65DD4;
+    margin-bottom: 40px;
+}
+
+.sidebar-nav { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+
+.sidebar-nav a {
+    color: #b0b3b8;
+    text-decoration: none;
+    padding: 14px 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    background-color: #A65DD4;
+    color: #fff;
+}
+
+.nav-bottom { margin-top: auto; border-top: 1px solid #333; padding-top: 20px; }
+.logout:hover { background-color: #ff4757 !important; }
+ 
+.main-content { 
+    flex: 1; 
+    margin-left: 260px; /* Sidebar genişliği kadar boşluk verdik! */
+    padding: 40px; 
+    min-height: 100vh;
+}
+
+/* Başlık Alanı */
+.top-bar { 
+    margin-bottom: 30px; 
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.top-bar h2 {
+    font-size: 24px;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+/* KART TASARIMI */
+.card { 
+    background: white; 
+    border-radius: 16px; 
+    padding: 25px; 
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #475569;
+}
+
+/* TABLO TASARIMI */
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th { 
+    padding: 16px; 
+    background: #f8fafc;
+    color: #64748b; 
+    font-size: 13px; 
+    text-transform: uppercase;
+    font-weight: 600;
+    border-bottom: 2px solid #f1f5f9;
+}
+td { 
+    padding: 16px; 
+    border-bottom: 1px solid #f1f5f9; 
+    font-size: 14px;
+    color: #334155;
+}
+
+/* Durum Etiketi */
+.badge-warning {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* BUTONLAR (Görseldeki gibi yan yana dizilmesi için) */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    background: #f1f5f9;
+}
+
+.btn-view { color: #3b82f6; }
+.btn-view:hover { background: #dbeafe; transform: translateY(-2px); }
+
+.btn-check { color: #10b981; }
+.btn-check:hover { background: #d1fae5; transform: translateY(-2px); }
+
+.btn-x { color: #ef4444; }
+.btn-x:hover { background: #fee2e2; transform: translateY(-2px); }

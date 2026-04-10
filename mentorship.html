@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentör Talepleri | Admin Paneli</title>
+    <link rel="stylesheet" href="css/mentor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="admin-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fas fa-user-graduate"></i>
+                <span>ADMIN PANEL</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                <a href="jobs.html" ><i class="fas fa-briefcase"></i> İş/Staj Onayları</a>
+                <a href="mentorship.html"class="active"><i class="fas fa-comments"></i> Mentörlük Talepleri</a>
+                <a href="events.html"><i class="fas fa-calendar-alt"></i> Etkinlik Yönetimi</a>
+                <a href="users.html"><i class="fas fa-users"></i> Kullanıcılar</a>
+                <div class="nav-bottom">
+                    <a href="index.html" id="logoutBtn" class="logout"><i class="fas fa-power-off"></i> Çıkış Yap</a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Mentörlük Başvuruları</h2>
+            </header>
+
+            <section class="card">
+                <h3>Onay Bekleyen Adaylar</h3>
+                <div class="table-wrapper">
+                    <table id="mentorTable">
+                        <thead>
+                            <tr>
+                                <th>Ad Soyad</th>
+                                <th>E-posta</th>
+                                <th>Unvan / Şirket</th>
+                                <th>Durum</th>
+                                <th>İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="js/mentorship.js"></script>
+</body>
+</html>

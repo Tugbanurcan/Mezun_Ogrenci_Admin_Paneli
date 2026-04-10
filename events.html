@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etkinlik Yönetimi | Admin Paneli</title>
+    <link rel="stylesheet" href="css/events.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="admin-wrapper">
+       <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fas fa-user-graduate"></i>
+                <span>ADMIN PANEL</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                <a href="jobs.html" ><i class="fas fa-briefcase"></i> İş/Staj Onayları</a>
+                <a href="mentorship.html"><i class="fas fa-comments"></i> Mentörlük Talepleri</a>
+                <a href="events.html"class="active"><i class="fas fa-calendar-alt"></i> Etkinlik Yönetimi</a>
+                <a href="users.html"><i class="fas fa-users"></i> Kullanıcılar</a>
+                <div class="nav-bottom">
+                    <a href="index.html" id="logoutBtn" class="logout"><i class="fas fa-power-off"></i> Çıkış Yap</a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h2>Etkinlik Yönetimi</h2>
+                <button id="openModalBtn" class="btn-primary">+ Yeni Etkinlik Ekle</button>
+            </header>
+
+            <section class="card">
+                <h3>Yayındaki Etkinlikler</h3>
+                <div class="table-wrapper">
+                    <table id="eventsTable">
+                        <thead>
+                            <tr>
+                                <th>Görsel</th>
+                                <th>Başlık</th>
+                                <th>Açıklama</th>
+                                <th>Tarih</th>
+                                <th>İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalTitle">Yeni Etkinlik Oluştur</h3>
+            <form id="addEventForm">
+                <div class="input-group">
+                    <label>Etkinlik Başlığı</label>
+                    <input type="text" id="eventTitle" placeholder="Etkinlik adını giriniz" required>
+                </div>
+                <div class="input-group">
+                    <label>Açıklama</label>
+                    <textarea id="eventDesc" rows="4" placeholder="Etkinlik detayları..." required></textarea>
+                </div>
+                <div class="input-group">
+                    <label>Görsel URL</label>
+                    <input type="url" id="eventImageUrl" placeholder="https://resim-linki.com/foto.jpg" required>
+                </div>
+                <div class="input-group">
+                    <label>Etkinlik Tarihi</label>
+                    <input type="datetime-local" id="eventDate" required>
+                </div>
+                <button type="submit" id="submitBtn" class="btn-save">Firebase'e Kaydet</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="imageModal" class="modal" onclick="this.style.display='none'" style="background:rgba(0,0,0,0.9); cursor:zoom-out;">
+        <img id="fullImage" style="display:block; margin: 5% auto; max-width:80%; border-radius:10px; box-shadow: 0 0 20px rgba(255,255,255,0.2);">
+    </div>
+
+    <script type="module" src="js/events.js"></script>
+</body>
+</html>
